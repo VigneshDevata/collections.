@@ -126,27 +126,27 @@ footer {
 const products = [
   {
     id: 1,
-    name: "Classic Shoes",
-    price: 1299,
-    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+    name: "Men's Casual Shirt",
+    price: 799,
+    image: "https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?w=600"
   },
   {
     id: 2,
-    name: "Stylish Bag",
-    price: 999,
-    image: "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"
+    name: "Women's Summer Dress",
+    price: 1199,
+    image: "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=600"
   },
   {
     id: 3,
-    name: "Fashion Watch",
-    price: 1499,
-    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+    name: "Men's Hoodie",
+    price: 999,
+    image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600"
   },
   {
     id: 4,
-    name: "Sunglasses",
-    price: 699,
-    image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600"
+    name: "Women's Jeans",
+    price: 899,
+    image: "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600"
   }
 ];
 
